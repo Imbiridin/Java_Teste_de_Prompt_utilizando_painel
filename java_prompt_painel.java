@@ -1,7 +1,7 @@
 import java.util.Scanner;
 import javax.swing.JOptionPane;
 
-public class java_VSCode {
+public class java_prompt_painel {
 
     public static void main(String[]args ) throws Exception {
 
